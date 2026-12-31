@@ -959,9 +959,10 @@ h2 {
   color: var(--teal);
   font-family: "Avenir Next", system-ui, sans-serif;
   font-weight: 600;
-  font-size: 17px;
+  font-size: 16px;
   letter-spacing: 0.005em;
   line-height: 1.5;
+  text-wrap: balance;
   overflow-wrap: anywhere;
 }
 .address-link:hover {
@@ -1420,7 +1421,7 @@ article .address-link {
     font-size: 21px;
   }
   .address-link {
-    font-size: 16px;
+    font-size: 15px;
   }
   .contact-note {
     font-size: 13px;
@@ -1643,7 +1644,7 @@ article .address-link {
     top: 2px;
   }
   .address-link {
-    font-size: 17px;
+    font-size: 16px;
   }
   .contact-note {
     font-size: 14px;

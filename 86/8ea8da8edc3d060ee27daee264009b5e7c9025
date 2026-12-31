@@ -1,0 +1,33 @@
+assets/appearance.js
+  s_ade03735865723::t_23e7996687a87a 1-8
+assets/site.css
+  s_ade03735865723::t_38e2f3d17fc37c 1-2191
+assets/site.js
+  s_ade03735865723::t_b9f829b478a6b3 1-490
+en-US/privacy.html
+  s_ade03735865723::t_1af0423583cf01 1-394
+en-US/support.html
+  s_ade03735865723::t_22eb595f108c91 1-1100
+index.html
+  s_ade03735865723::t_3cb9c2b2cd4a49 1-14
+zh-Hans/privacy.html
+  s_ade03735865723::t_7c2ec63c43a241 1-364
+zh-Hans/support.html
+  s_ade03735865723::t_1dc66d43188010 1-1057
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "868ea8da8edc3d060ee27daee264009b5e7c9025",
+  "prompts": {},
+  "sessions": {
+    "s_ade03735865723": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fb-694b-73d1-a99a-bbbdd1b90599",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaoyang.li <pmmlee@qq.com>"
+    }
+  }
+}
